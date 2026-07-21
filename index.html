@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>محمد بن محه الغويدي</title>
+    <title>محمد بن محه الغويدي - المستشفيات أسرار ..!</title>
     <style>
         :root {
             --bg-color: #121212;
@@ -18,35 +18,49 @@
             color: var(--text-color);
             margin: 0;
             padding: 0;
-            line-height: 1.8;
+            line-height: 1.9;
         }
         header {
             background-color: #0d0d0d;
             border-bottom: 2px solid var(--accent-gold);
-            padding: 20px 0;
-            text-align: center;
+            padding: 15px 20px;
         }
         .header-container {
             max-width: 1000px;
             margin: 0 auto;
-            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid var(--accent-gold);
+            object-fit: cover;
         }
         h1 {
             color: var(--accent-gold);
             margin: 0;
-            font-size: 2.2rem;
+            font-size: 1.8rem;
         }
         nav {
             background: #181818;
-            padding: 10px 0;
+            padding: 12px 0;
             text-align: center;
             border-bottom: 1px solid #2a2a2a;
         }
         nav a {
             color: var(--text-color);
             text-decoration: none;
-            margin: 0 15px;
+            margin: 0 12px;
             font-weight: bold;
+            font-size: 0.95rem;
             transition: color 0.3s;
         }
         nav a:hover {
@@ -59,7 +73,7 @@
         }
         article {
             background-color: var(--card-bg);
-            padding: 30px;
+            padding: 35px;
             border-radius: 8px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.5);
             border-right: 4px solid var(--accent-gold);
@@ -67,18 +81,30 @@
         h2 {
             color: var(--accent-gold);
             border-bottom: 1px solid #333;
-            padding-bottom: 10px;
+            padding-bottom: 12px;
+            margin-top: 0;
+            font-size: 1.8rem;
         }
         h3 {
-            color: #f0f0f0;
-            margin-top: 25px;
+            color: #ffffff;
+            margin-top: 30px;
+            font-size: 1.3rem;
+            border-right: 3px solid var(--accent-gold);
+            padding-right: 10px;
+        }
+        p {
+            font-size: 1.1rem;
+            text-align: justify;
+            margin-bottom: 20px;
         }
         blockquote {
             background: #282828;
-            border-right: 3px solid var(--accent-gold);
-            margin: 20px 0;
-            padding: 15px;
-            font-style: italic;
+            border-right: 4px solid var(--accent-gold);
+            margin: 25px 0;
+            padding: 15px 20px;
+            font-weight: bold;
+            color: #fff;
+            border-radius: 0 5px 5px 0;
         }
         footer {
             text-align: center;
@@ -88,13 +114,28 @@
             margin-top: 40px;
             border-top: 1px solid #222;
         }
+        @media (max-width: 600px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+        }
     </style>
 </head>
 <body>
 
     <header>
         <div class="header-container">
-            <h1>محمد بن محه الغويدي</h1>
+            <div class="logo-area">
+                <!-- صورة الشعار أعلى اليمين -->
+                <img src="https://ui-avatars.com/api/?name=%D9%85+%D8%BA&background=d4af37&color=121212&size=128" alt="شعار" class="logo-img">
+                <h1>محمد بن محه الغويدي</h1>
+            </div>
         </div>
     </header>
 
@@ -109,20 +150,26 @@
     <div class="container">
         <article>
             <h2>المستشفيات أسرار ..!</h2>
+            
             <p>في كل بيت حكايات تُروى خلف الأبواب الموصدة، وأسرار تُحفظ بين الجدران الأربعة، لا يطلع عليها إلا أهلها. ولكن، هل تأملنا يوماً في بيوت أخرى، تبدو عامة للعيان، لكنها تحتضن من الأسرار ما يفوق أحياناً أسرار البيوت الخاصة؟ إنها المستشفيات، تلك الصروح الشامخة التي لا تزال، وستظل، بيوتًا للأسرار.</p>
 
-            <h3>[حكايات خلف الجدران البيضاء]</h3>
-            <p>داخل أروقة المستشفيات، تتشابك قصص لا تُحصى، وتُنسج حكايات الصبر والابتلاء. هنا يرقد مريض أنهكه المرض المزمن، يصارع الألم بصمت، وقد لا يعلم أحد حجم معاناته إلا الله ومن يخدمه.</p>
+            <h3>حكايات خلف الجدران البيضاء</h3>
+            <p>داخل أروقة المستشفيات، تتشابك قصص لا تُحصى، وتُنسج حكايات الصبر والابتلاء. هنا يرقد مريض أنهكه المرض المزمن، يصارع الألم بصمت، وقد لا يعلم أحد حجم معاناته إلا الله ومن يخدمه. وهناك عائلة تنتظر بفارغ الصبر خروج قريبها من غرفة العمليات، تدعو بقلوب وجلة وأكفٍّ متضرعة. وفي قسم آخر، تُستقبل حياة جديدة بابتسامات وأفراح، بينما يُودَّع راحلٌ إلى دار الحق بالدموع والدعوات.</p>
+
+            <p>إنها أسرار المشاعر البشريّة في أوج لحظاتها: بين الخوف والأمل، والحزن والفرح، والعجز والقدرة. أسرارٌ لا تسجلها التقارير الطبية، بل تُحفر في قلوب أصحابها وفي ذاكرة هذا المكان.</p>
 
             <blockquote>
                 «ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى ولا غم حتى الشوكة يشاكها إلا كفر الله بها من خطاياه»
             </blockquote>
 
-            <h3>[الكادر الطبي: أمناء على الأسرار]</h3>
-            <p>في هذا العالم المليء بالأسرار، يقف الكادر الطبي والتمريضي، وموظفو المستشفيات، وحتى عمال النظافة، كأمناء على هذه الحكايات الإنسانية.</p>
+            <h3>الكادر الطبي: أمناء على الأسرار</h3>
+            <p>في هذا العالم المليء بالأسرار، يقف الكادر الطبي والتمريضي، وموظفو المستشفيات، وحتى عمال النظافة، كأمناء على هذه الحكايات الإنسانية. إنهم لا يداوون الأجساد فحسب، بل يلامسون الأرواح، ويطلعون على لحظات الضعف الإنساني التي يتوارى عنها صاحبها عادةً عن عيون الناس. الأمانة هنا ليست مجرد قسم مهني، بل هي شرفٌ وواجبٌ إنساني وأخلاقي، يتطلب كتمان الأسرار، ومراعاة مشاعر المرضى وذويهم، ومسح دموع المحزونين، وشدّ أزر الخائفين.</p>
 
-            <h3>[الصبر والاحتساب: مفتاح الفرج]</h3>
-            <p>لقد أدرك سلفنا الصالح حكمة الابتلاء وأسرار المرض، فجعلوه محطة للتزود بالصبر والاحتساب.</p>
+            <h3>الصبر والاحتساب: مفتاح الفرج</h3>
+            <p>لقد أدرك سلفنا الصالح حكمة الابتلاء وأسرار المرض، فجعلوه محطة للتزود بالصبر والاحتساب. يقول ابن القيم رحمه الله: «ولولا أنه سبحانه يعالج عباده بأدوية المحن والابتلاء لغوا وطغوا وعتوا، والله تعالى إذا أراد بعبد خيراً سقاء دواء من الابتلاء والامتحان على قدر حاله، يستفرغ به من الأدواء المهلكة». فكل ألم يمر به المريض، وكل أسرار يُخفيها في صدره وهو يكتوي بنار المرض، هي رفعةٌ للدرجات وتحطيطٌ للسيئات إذا صاحبها الصبر والرضا بقضاء الله وقدره.</p>
+
+            <h3>خاتمة وتحية تقدير</h3>
+            <p>إن المستشفيات ليست مجرد مبانٍ وأجهزة، بل هي مجتمعات مصغرة تعج بالأسرار والعبر. هي تذكرنا دائماً بنعمة الصحة، وضآلة الدنيا، وأهمية التكافل والتراحم. فلنذكر دائماً أولئك الذين يرقدون على أسرة الشفاء بالدعوات الصادقة، ولنقدر الجهود العظيمة التي يبذلها الكادر الطبي، أولئك الساهرون على راحة المرضى، والحافظون لأسرارهم بكل أمانة وإخلاص.</p>
         </article>
     </div>
 
